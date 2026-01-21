@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cancillería Arcana | Sapiencia Improvisada</title>
+    <link rel="stylesheet" href="estilos_indexsapiencia.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    
+    <header class="cabecera">
+        <div class="logo-container">
+            <img src="img/logos/logobueno.png" alt="logo sapiencia" class="logo-img">
+        </div>
+        <div class="caja-nombre">
+            <span class="nombre-sitio">Sapiencia Improvisada</span>
+        </div>
+        <input type="checkbox" id="menu-check" class="menu-checkbox">
+        <label for="menu-check" class="menu-bttn">MENÚ ▼</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="academia.html">La Academia</a></li>
+                <li><a href="disciplinas.html">Disciplinas</a></li>
+                <li><a href="cancilleria.html">Cancillería</a></li>
+                <li><a href="oraculo.html">El Oráculo</a></li>
+                <li><a href="red-eterea.html">Red Etérea</a></li>
+                <li><a href="contacto.html">Enviar Cuervos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="seccion-cancilleria">
+        <div class="contenedor-cancilleria">
+
+            <div class="cabecera-seccion">
+                <div class="icono-cabecera-grande"><img src="img/iconos/pergamino.png" alt="pergamino"></div>
+                <h1>Cancillería Arcana</h1>
+                <p class="subtitulo-magico">Administración y servicios académicos del Instituto</p>
+            </div>
+
+            <div class="tabs-cancilleria">
+                <button class="tab-btn activa" data-tab="admision">
+                    <i data-lucide="clipboard-check"></i> Ritos de Admisión
+                </button>
+                <button class="tab-btn" data-tab="patrocinios">
+                    <i data-lucide="award"></i> Patrocinios de Gremio
+                </button>
+                <button class="tab-btn" data-tab="pergaminos">
+                    <i data-lucide="scroll"></i> Pergaminos de Maestría
+                </button>
+                <button class="tab-btn" data-tab="archivos">
+                    <i data-lucide="file-text"></i> Archivos del Consejo
+                </button>
+                <button class="tab-btn" data-tab="claustro">
+                    <i data-lucide="users"></i> El Claustro
+                </button>
+            </div>
+
+            <div class="contenido-tabs">
+
+                <div id="admision" class="tab-content activo">
+                    <h2 class="titulo-tab">Ritos de Admisión</h2>
+                    <div class="bloque-texto-tab">
+                        <h3 class="subtitulo-tab">Requisitos Básicos</h3>
+                        <ul class="lista-magica">
+                            <li>Edad mínima de 16 años o aptitud mágica demostrada</li>
+                            <li>Prueba de afinidad arcana (realizada en el Instituto)</li>
+                            <li>Carta de recomendación de un mago certificado (opcional)</li>
+                            <li>Entrevista personal con el claustro</li>
+                        </ul>
+                    </div>
+                    <div class="bloque-texto-tab">
+                        <h3 class="subtitulo-tab">Proceso de Selección</h3>
+                        <p>El proceso consta de tres fases:</p>
+                        <ol class="lista-numerada-magica">
+                            <li>Evaluación de afinidad mágica mediante cristales ancestrales</li>
+                            <li>Pruebas prácticas de habilidades básicas</li>
+                            <li>Entrevista con el Consejo de Maestros</li>
+                        </ol>
+                    </div>
+                    <button class="boton-dorado-grande">Iniciar Solicitud de Admisión</button>
+                </div>
+
+                <div id="patrocinios" class="tab-content">
+                    <h2 class="titulo-tab">Patrocinios de Gremio</h2>
+                    <p class="texto-intro">El Instituto Mágico ofrece diversos programas de patrocinio para estudiantes con aptitudes excepcionales o necesidades económicas.</p>
+                    
+                    <div class="grid-patrocinios">
+                        <div class="tarjeta-patrocinio dorado">
+                            <h3>Beca de Excelencia Arcana</h3>
+                            <p>Para estudiantes con las puntuaciones más altas en las pruebas de admisión.</p>
+                            <span class="dato-clave">Cubre: 100% matrícula</span>
+                        </div>
+                        <div class="tarjeta-patrocinio morado">
+                            <h3>Patrocinio del Gremio de Alquimistas</h3>
+                            <p>Para estudiantes enfocados en alquimia y transmutación.</p>
+                            <span class="dato-clave">Cubre: 75% matrícula + materiales</span>
+                        </div>
+                        <div class="tarjeta-patrocinio verde">
+                            <h3>Beca de Necesidad Mágica</h3>
+                            <p>Apoyo económico según situación familiar.</p>
+                            <span class="dato-clave">Cubre: Variable según caso</span>
+                        </div>
+                        <div class="tarjeta-patrocinio dorado">
+                            <h3>Programa Aprendiz-Maestro</h3>
+                            <p>Trabajo asistente a cambio de reducción de matrícula.</p>
+                            <span class="dato-clave">Cubre: 50% matrícula</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="pergaminos" class="tab-content">
+                    <h2 class="titulo-tab">Pergaminos de Maestría</h2>
+                    <p class="texto-intro">Al completar tus estudios, recibirás certificaciones oficiales reconocidas por todos los reinos:</p>
+                    
+                    <div class="lista-pergaminos">
+                        <div class="item-pergamino dorado">
+                            <i data-lucide="award"></i>
+                            <div>
+                                <h3>Pergamino de Iniciado (1-2 años)</h3>
+                                <p>Certificación básica en fundamentos de magia. Permite práctica supervisada.</p>
+                            </div>
+                        </div>
+                        <div class="item-pergamino morado">
+                            <i data-lucide="award"></i>
+                            <div>
+                                <h3>Pergamino de Adepto (3-4 años)</h3>
+                                <p>Certificación avanzada con especialización. Permite práctica independiente.</p>
+                            </div>
+                        </div>
+                        <div class="item-pergamino verde">
+                            <i data-lucide="award"></i>
+                            <div>
+                                <h3>Pergamino de Archimaestre (4-5 años)</h3>
+                                <p>Máxima certificación. Otorga derecho a enseñar y abrir academias propias.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="archivos" class="tab-content">
+                    <h2 class="titulo-tab">Archivos del Consejo</h2>
+                    <p class="texto-intro">Documentos oficiales y actas del Consejo de Maestros, disponibles para consulta:</p>
+                    
+                    <div class="lista-archivos">
+                        <div class="item-archivo">
+                            <div>
+                                <h4>Reglamento Académico 2025</h4>
+                                <span>Actualizado: Noviembre 2025</span>
+                            </div>
+                            <i data-lucide="file-text"></i>
+                        </div>
+                        <div class="item-archivo">
+                            <div>
+                                <h4>Código de Ética Mágica</h4>
+                                <span>Actualizado: Octubre 2025</span>
+                            </div>
+                            <i data-lucide="file-text"></i>
+                        </div>
+                        <div class="item-archivo">
+                            <div>
+                                <h4>Calendario Académico 2025-2026</h4>
+                                <span>Actualizado: Septiembre 2025</span>
+                            </div>
+                            <i data-lucide="file-text"></i>
+                        </div>
+                        <div class="item-archivo">
+                            <div>
+                                <h4>Actas del Consejo - Sesión 47</h4>
+                                <span>Fecha: 15 Noviembre 2025</span>
+                            </div>
+                            <i data-lucide="file-text"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="claustro" class="tab-content">
+                    <h2 class="titulo-tab">El Claustro</h2>
+                    <p class="texto-intro">Conoce a los maestros legendarios que conforman el Consejo del Instituto.</p>
+                    
+                    <div class="grid-claustro">
+                        
+                        <div class="tarjeta-maestro">
+                            <img src="img/claustro/Frieren.png" alt="Frieren" class="avatar-maestro">
+                            <h3>Archimaestra Frieren</h3>
+                            <p class="cargo">Directora del Instituto</p>
+                            <p class="especialidad">Especialidad: Magia Ancestral</p>
+                        </div>
+
+                        <div class="tarjeta-maestro">
+                            <img src="img/claustro/roy_mustang.png" alt="Roy Mustang" class="avatar-maestro">
+                            <h3>Maestro Roy Mustang</h3>
+                            <p class="cargo">Jefe Departamento de Elementos</p>
+                            <p class="especialidad">Especialidad: Alquimia de Fuego</p>
+                        </div>
+
+                        <div class="tarjeta-maestro">
+                            <img src="img/claustro/goyo.png" alt="Satoru Gojo" class="avatar-maestro">
+                            <h3>Maestro Satoru Gojo</h3>
+                            <p class="cargo">Jefe Departamento de Hechicería</p>
+                            <p class="especialidad">Especialidad: Técnica de Infinito</p>
+                        </div>
+
+                        <div class="tarjeta-maestro">
+                            <img src="img/claustro/sung.png" alt=" Sung Jinwoo" class="avatar-maestro">
+                            <h3>Maestro Sung Jinwoo</h3>
+                            <p class="cargo">Jefe Departamento de Asesinos Magicos</p>
+                            <p class="especialidad">Especialidad: Magia de Sombras</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div> </div>
+    </section>
+
+    <footer class="pie-pagina">
+        <div class="grid-pie">
+            <div class="logo-pie"><img src="img/logos/Biglogo.png" alt="Escudo"></div>
+            <div class="info-pie">
+                <p>Academia de Sapiencia Improvisada y Artes Caóticas</p>
+            </div>
+            <div class="social-pie"><a href="red-eterea.html">Red Etérea</a></div>
+        </div>
+        <div class="derechos"><p>&copy; 2025 Sapiencia Improvisada</p></div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Inicializa los iconos de Lucide
+        lucide.createIcons();
+    </script>
+</body>
+</html>

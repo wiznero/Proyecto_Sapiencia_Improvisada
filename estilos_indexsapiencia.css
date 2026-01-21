@@ -1,0 +1,1493 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Pirata+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #202355;
+    color : #f0f0f0;
+    font-family: 'Lora', serif;
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: 'Pirata One', cursive;
+    color: #ffd51e;
+}
+
+a{
+    text-decoration: none;
+    transition: color 0.3s ease; 
+}
+
+/* Header ----------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+.cabecera{
+    background-color: #111;
+    color: #ffd51e;
+    padding: 15px 20px;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center; 
+    position: relative;   /* Para que el menú desplegable sepa dónde colocarse luego */
+}
+
+/*LOGO*/
+.logo-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 0 0 auto;
+}
+
+
+.logo-img{
+    height: 80px;
+}
+
+.menu-checkbox{
+    display: none;
+}
+
+.menu-bttn{
+    position: absolute;
+    right: 20px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    border: 1px solid #ffd51e;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-family: 'Pirata One', cursive;
+}
+
+/* EL MENÚ (NAVBAR) -------------------------------------------------*/
+.navbar {
+    position: absolute;
+    top: 100%; /* Justo debajo del header */
+    right: 0;
+    width: 150px;
+    background-color: #111;
+    display: none;
+    border: 1px solid black;
+    z-index: 1000;
+}
+
+.menu-checkbox:checked ~ .navbar{
+    display: block;
+}
+
+.navbar ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.navbar a{
+    display: block;
+    padding: 15px 20px;
+    color: #ffd51e;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+
+.navbar a:hover{
+    color: #f0f0f0; /* Oro Mágico */
+    background-color: #9c8934;
+}
+
+.caja-nombre{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.nombre-sitio{
+    font-size: 4em;
+    font-family: 'Pirata One', cursive;
+    margin-left: -280px;
+}
+
+/* --- SECCIÓN HERO (PORTADA) ------------------------------------------------------------------------------------------------------------------------------------ */
+.seccion-hero{
+    height: 100vh;
+    background-image: url(img/fondo_index.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+
+}
+
+.seccion-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+}
+
+.contenido-hero{
+    position: relative;
+    z-index: 10;
+    max-width: 800px;
+    padding: 20px;
+}
+
+
+
+.contenido-hero h1{
+    font-size: 4.5em;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    margin-bottom: 0.2em;
+}
+
+.cita-hero{
+    font-family: 'Lora', serif; 
+    font-size: 2em;
+    font-style: italic;
+    margin-bottom: 1.5em;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+
+/* ESTILOS PARA BOTONES HERO*/
+.primer-btn-hero, .segundo-btn-hero{
+    display: inline-block; 
+    padding: 12px 25px; 
+    border-radius: 5px; 
+    font-family: 'Lora', serif; 
+    font-size: 1.1em; 
+    text-transform: uppercase; 
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease; 
+    border: none; 
+    cursor: pointer; 
+    text-align: center;
+}
+
+.primer-btn-hero{
+    background-color: #ffd51e;
+    color: #202355; /* Azul Noche */
+    border: 1px solid #202355;
+}
+
+.primer-btn-hero:hover {
+    background-color: #ab52c5; /* Púrpura Arcano */
+    color: #f0f0f0; 
+    transform: translateY(-2px); 
+}
+
+/* Botón secundario */
+.segundo-btn-hero {
+    background-color: #00ac7f; /* Verde Poción */
+    color: #202355; 
+    border: 1px solid #202355; 
+}
+
+.segundo-btn-hero:hover {
+    background-color: #ab52c5; /* Púrpura Arcano */
+    color: #ffd51e; 
+    transform: translateY(-2px); 
+}
+
+/* --- SECCIÓN: EXPLORA (GRID DE TARJETAS) --------------------------------------------------------------------------------------------------------------------------------------- */
+.contenedor-contenido-grid{
+    padding: 80px 20px; /* 80px arriba/abajo, 20px lados */
+    max-width: 1200px; /* Para que no se estire infinito en pantallas gigantes */
+    margin: 0 auto;
+}
+
+.contenedor-contenido-grid h2{
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+
+.grid-tarjetas{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+.tarjeta{
+    background-color: rgba(255, 255, 255, 0.05); 
+    border: 1px solid rgba(255, 255, 255, 0.15); 
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    color: #f0f0f0;
+    text-decoration: none;
+}
+
+.tarjeta:hover{
+    background-color: rgba(255, 255, 255, 0.1); 
+    transform: translateY(-5px);
+    border-color: #ffd51e; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3); 
+}
+
+/* CAJA ICONO */
+.caja-icono{
+    width: 60px;
+    height: 60px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+}
+
+.caja-icono img{
+    width: 30px;
+    height: 30px;
+}
+
+/* Colores de los degradados */
+.gradiente-amar{background:linear-gradient(135deg, #ffd51e, #ffac1e);}
+.gradiente-rosa{background:linear-gradient(135deg, #ff9a9e, #fecfef);}
+.gradiente-azul{background:linear-gradient(135deg, #a18cd1, #fbc2eb);}
+.gradiente-ver{background:linear-gradient(135deg, #84fab0, #8fd3f4);}
+.gradiente-purpura{background:linear-gradient(135deg, #e0c3fc, #8ec5fc);}
+.gradiente-naranja{background:linear-gradient(135deg, #f6d365, #fda085);}
+
+.tarjeta h3 {
+    font-size: 1.8em; 
+    text-align: left; 
+    margin-bottom: 10px; 
+}
+
+.tarjeta p {
+    font-family: 'Lora', serif; 
+    font-size: 1em; 
+    color: #f0f0f0; 
+    text-align: left; 
+    margin-bottom: 25px; 
+    flex-grow: 1; 
+}
+
+
+/* --- PIE DE PÁGINA (FOOTER) ----------------------------------------------------------------------------------------------------------------------*/
+
+.pie-pagina{
+    background-color: rgba(255, 255, 255, 0.1); 
+    margin-top: auto;
+    padding-top: 40px;
+}
+
+.grid-pie{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+
+.logo-pie img{
+    height: 100px;
+}
+
+.info-pie p{
+    font-family:  'Lora', serif;
+    font-style: italic;
+    margin: 0;
+    margin-bottom: 5px;
+}
+.social-pie a{
+    color: #f3cb1a;
+}
+
+.social-pie a:hover{
+    color: #00ac7f; 
+}
+
+.derechos{
+    text-align: center;
+    padding: 20px;
+    background-color: #000;
+}
+
+/* --- ANIMACIONES DE SCROLL ---------------------------------------------------------------------------------------------------------------------------------*/
+
+/* ESTADO 1: Invisible y desplazado */
+.oculto {
+    opacity: 0;             /* Invisible */
+    transform: translateY(50px); /* Empujado 50px hacia abajo */
+    transition: all 1s ease; /* La magia: tarda 1 segundo en cambiar suavemente */
+}
+
+/* ESTADO 2: Visible y en su sitio */
+.mostrar {
+    opacity: 1;             /* Totalmente visible */
+    transform: translateY(0); /* Vuelve a su posición original */
+}
+
+/* --- PÁGINA DE CONTACTO -----------------------------------------------------------------------------------------------------------------------------------------*/
+
+.seccion-contacto{
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    background-image: url(img/fondo_cuervos.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.contenedor-formulario{
+    max-width: 600px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border: 1px solid black;
+}
+
+.grupo-input label{
+    display: block;
+    font-family: 'Pirata One', cursive;
+    color: #f3cb1a;
+    padding: 10px;
+}
+
+.grupo-input input, .grupo-input textarea{
+    width: 100%;
+    display: block;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color:rgba(0, 0, 0, 0.5);
+    color: #f0f0f0;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+/* --- PÁGINA RED ETÉREA (LOGIN) --------------------------------------------------------------------------------------------------------------------*/
+
+
+/* 1. EL FONDO Y LA SECCIÓN */
+.seccion-autenti {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    /* Asegúrate de que esta es la ruta a tu fondo cósmico */
+    background-image: url('img/fondo_redEterea.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* 2. LA TARJETA MÁGICA PRINCIPAL */
+.container-autenti {
+    width: 100%;
+    max-width: 450px; 
+    padding: 40px 30px;
+    
+    /* Fondo oscuro degradado */
+    background: linear-gradient(180deg, #1e1231 0%, #0f0818 100%);
+    
+    /* Borde dorado brillante */
+    border: 2px solid #c09853;
+    border-radius: 25px; 
+    
+    /* DOBLE SOMBRA: Una exterior dorada y una interior oscura para profundidad */
+    box-shadow: 
+        0 0 25px rgba(192, 152, 83, 0.5), /* Resplandor exterior dorado */
+        inset 0 0 50px rgba(0, 0, 0, 0.8); /* Sombra interior para profundidad */
+    text-align: center;
+    position: relative; 
+}
+
+/* 3. EL ICONO DE ARRIBA */
+.autenti-icono img {
+    width: 100px; /* Tamaño más grande */
+    height: auto;
+    margin-bottom: 15px;
+    /* EFECTO DE RESPLANDOR DORADO EN EL ICONO */
+    filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.8));
+}
+
+.autenti-icono h2 {
+    font-family: 'Pirata One', cursive;
+    color: #f0e6d2; /* Un color crema más claro */
+    font-size: 2em;
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px rgba(192, 152, 83, 0.5);
+}
+
+/* 4. LAS PESTAÑAS (TABS) */
+.autenti-tabs {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    border-bottom: none; /* Quitamos la línea de antes */
+}
+
+.autenti-tabs button {
+    flex: 1; /* Que ocupen el mismo ancho */
+    padding: 12px;
+    font-family: 'Pirata One', cursive;
+    font-size: 1.3rem;
+    cursor: pointer;
+    background: rgba(0, 0, 0, 0.3); /* Fondo oscuro inactivo */
+    color: #888; /* Texto gris inactivo */
+    border: 1px solid rgba(192, 152, 83, 0.3); /* Borde sutil inactivo */
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+/* ESTILO DE LA PESTAÑA ACTIVA */
+.autenti-tabs button.activo {
+    color: #f0e6d2; /* Texto claro */
+    /* Degradado dorado sutil */
+    background: linear-gradient(180deg, rgba(192, 152, 83, 0.2) 0%, rgba(0, 0, 0, 0) 100%);
+    border: 2px solid #c09853; /* Borde dorado marcado */
+    box-shadow: 0 0 15px rgba(192, 152, 83, 0.3); /* Pequeño resplandor */
+}
+
+/* 5. LOS FORMULARIOS */
+.form-log, .form-reg {
+    display: none; /* Ocultos por defecto */
+    text-align: left; /* Alineamos los inputs a la izquierda */
+}
+/* Solo mostramos el activo */
+.form-log.activo, .form-reg.activo {
+    display: block;
+    animation: aparecerSuave 0.5s ease forwards;
+}
+
+@keyframes aparecerSuave {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 6. INPUTS Y LABELS (ESTILO EXACTO) */
+.form-log label, .form-reg label {
+    display: block;
+    font-family: 'Lora', serif;
+    font-size: 0.9em;
+    color: #c09853; /* Color dorado mate para las etiquetas */
+    margin-bottom: 8px;
+    margin-top: 20px;
+}
+
+.form-log input, .form-reg input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    
+    /* Fondo oscuro semitransparente */
+    background-color: rgba(15, 8, 24, 0.8);
+    
+    /* Borde fino y sutil */
+    border: 1px solid rgba(192, 152, 83, 0.4);
+    border-radius: 10px;
+    color: #f0e6d2;
+    font-family: 'Lora', serif;
+    font-size: 1em;
+    transition: all 0.3s;
+}
+
+/* Al hacer clic en un input */
+.form-log input:focus, .form-reg input:focus {
+    outline: none;
+    border-color: #c09853; /* Borde dorado al escribir */
+    box-shadow: 0 0 10px rgba(192, 152, 83, 0.2);
+}
+
+/* 7. EL BOTÓN FINAL */
+.btn-enviar {
+    width: 100%;
+    padding: 15px;
+    margin-top: 30px;
+    /* Degradado dorado/bronce intenso */
+    background: linear-gradient(180deg, #be8e4a 0%, #68462b 100%);
+    border: 1px solid #c09853;
+    border-radius: 12px;
+    color: #fff;
+    font-family: 'Pirata One', cursive;
+    font-size: 1.4em;
+    cursor: pointer;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: all 0.3s;
+}
+
+.btn-enviar:hover {
+    filter: brightness(1.1); /* Un poco más brillante al pasar el ratón */
+    transform: translateY(-2px);
+}
+
+
+/* PÁGINA DEL ORÁCULO ========================================= */
+
+.seccion-oraculo {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #202355, #2a2d6e);
+    padding: 60px 20px;
+}
+
+.contenedor-oraculo {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.cabecera-seccion {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cabecera-seccion h1 {
+    font-family: 'Pirata One', cursive;
+    font-size: 60px;
+    color: #ffd51e;
+}
+
+.subtitulo-magico {
+    font-size: 24px;
+    color: rgba(245, 245, 220, 0.85);
+    margin-bottom: 40px;
+}
+
+.bloque-info h2 {
+    font-family: 'Pirata One';
+    color: #ffd51e;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.bloque-info {
+    margin-bottom: 60px;
+}
+
+.grid-departamentos {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.tarjeta-simple {
+    background: rgba(42, 45, 110, 0.6);
+    padding: 20px;
+    border-radius: 14px;
+    border: 2px solid rgba(255, 213, 30, 0.2);
+    color: #f5f5dc;
+    font-size: 20px;
+    transition: .3s;
+    text-align: center;
+}
+
+.tarjeta-simple:hover {
+    border-color: rgba(255, 213, 30, 0.6);
+    transform: translateY(-5px);
+}
+
+.grid-sendas {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.tarjeta-senda {
+    background: rgba(42, 45, 110, 0.6);
+    padding: 30px;
+    border-radius: 18px;
+    border: 2px solid rgba(171, 82, 197, 0.3);
+    color: #f5f5dc;
+    transition: all 0.3s ease;
+}
+
+.tarjeta-senda:hover {
+    border-color: rgba(171, 82, 197, 0.6);
+    box-shadow: 0 10px 25px rgba(171, 82, 197, 0.2);
+}
+
+.tarjeta-senda h3 {
+    font-family: 'Pirata One';
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #ab52c5;
+}
+
+.etiqueta-duracion {
+    display: inline-block;
+    background: rgba(171, 82, 197, 0.3);
+    padding: 8px 18px;
+    border-radius: 20px;
+    color: #ffd51e;
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-size: 0.9em;
+}
+
+
+.caja-destinos {
+    background: rgba(42, 45, 110, 0.6);
+    padding: 30px;
+    border-radius: 18px;
+    border: 2px solid rgba(0, 172, 127, 0.3);
+    color: #f5f5dc;
+}
+
+.caja-destinos p {
+    margin-bottom: 25px;
+    font-size: 1.1em;
+}
+
+.lista-destinos {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.item-destino {
+    padding: 12px 20px;
+    background: rgba(0, 172, 127, 0.2);
+    border: 1px solid rgba(0, 172, 127, 0.3);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.1em;
+    transition: all 0.3s;
+}
+
+.item-destino:hover {
+    background: rgba(0, 172, 127, 0.3);
+    transform: translateX(5px);
+}
+
+.punto-magico {
+    color: #ffd51e;
+    font-size: 1.2em;
+}
+
+@media (max-width: 768px) {
+    .cabecera-seccion h1 {
+        font-size: 45px;
+    }
+    .bloque-info h2 {
+        font-size: 32px;
+    }
+    .seccion-oraculo {
+        padding: 40px 15px;
+    }
+}
+
+.cabecera-seccion img{
+    width: 100px;
+    height: 100px;
+}
+
+/* PÁGINA DE LA ACADEMIA ========================================= */
+
+/* --- SECCIÓN PRINCIPAL Y TÍTULOS --- */
+.seccion-academia {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #202355, #2a2d6e);
+    padding: 60px 20px;
+}
+
+.contenedor-academia {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Títulos limpios y centrados (para Aulas, Instalaciones y Leyenda) */
+.titulo-sin-icono {
+    text-align: center;
+    margin-bottom: 40px;
+    margin-top: 60px; /* Un poco de aire arriba */
+}
+
+.titulo-sin-icono h2 {
+    font-family: 'Pirata One';
+    color: #ffd51e;
+    font-size: 3.5rem; /* Título bien grande */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* --- REJILLA DE GALERÍA (Para las fotos) --- */
+.bloque-galeria {
+    margin-bottom: 40px;
+}
+
+.grid-galeria {
+    display: grid;
+    /* Columnas automáticas: mínimo 300px, se adaptan */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* --- TARJETAS CON EFECTO ZOOM --- */
+.tarjeta-galeria {
+    background: rgba(42, 45, 110, 0.6);
+    border: 2px solid rgba(255, 213, 30, 0.2);
+    border-radius: 15px;
+    overflow: hidden; /* IMPORTANTE: El secreto para recortar el zoom */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column; /* Para que el texto quede siempre abajo */
+}
+
+.tarjeta-galeria:hover {
+    border-color: rgba(255, 213, 30, 0.8);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* El marco donde va la foto */
+.marco-imagen {
+    height: 250px; /* Altura fija para todas las fotos */
+    position: relative;
+    overflow: hidden;
+}
+
+/* LA IMAGEN DENTRO DE LA TARJETA */
+.img-zoom {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Rellena el hueco sin deformarse */
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Animación suave y elegante */
+}
+
+/* EL EFECTO ZOOM AL PASAR EL RATÓN */
+.tarjeta-galeria:hover .img-zoom {
+    transform: scale(1.15); /* Crece un 15% */
+}
+
+/* Lupa superpuesta al pasar el ratón */
+.capa-hover {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(32, 35, 85, 0.5); /* Capa azul oscura semitransparente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    opacity: 0; /* Invisible al principio */
+    transition: opacity 0.3s ease;
+}
+
+.tarjeta-galeria:hover .capa-hover {
+    opacity: 1; /* Visible al hover */
+}
+
+/* Texto debajo de la foto */
+.info-tarjeta {
+    padding: 25px;
+    flex-grow: 1; /* Ocupa el espacio restante */
+    background: rgba(0,0,0,0.2);
+}
+
+.info-tarjeta h3 {
+    font-family: 'Pirata One';
+    color: #f5f5dc;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.info-tarjeta p {
+    color: #ccc;
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/*LEYENDA ------------------------------------------------------------------------------------------------------- */
+.bloque-leyenda-gigante {
+    margin: 100px 0; /* Mucho espacio para destacar */
+    padding: 50px 30px;
+    background: rgba(0, 0, 0, 0.3); /* Fondo oscuro para separar la sección */
+    border-radius: 30px;
+    border: 1px solid rgba(255, 213, 30, 0.1);
+}
+
+/* Línea temporal vertical */
+.timeline-gigante {
+    display: flex;
+    flex-direction: column;
+    gap: 60px; /* Mucho espacio entre hitos */
+    max-width: 900px;
+    margin: 0 auto; /* Centrado */
+    position: relative;
+}
+
+/* Línea conectora central */
+.timeline-gigante::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 20px; bottom: 20px;
+    width: 4px;
+    background: rgba(255, 213, 30, 0.3);
+    border-radius: 2px;
+}
+
+/* CADA HITO DE LA HISTORIA */
+.hito-epico {
+    background: linear-gradient(135deg, rgba(42, 45, 110, 0.7), rgba(32, 35, 85, 0.8));
+    padding: 40px 50px;
+    /* Borde izquierdo grueso dorado para marcar la línea */
+    border-left: 6px solid #ffd51e;
+    border-radius: 0 25px 25px 0; /* Redondeado solo a la derecha */
+    position: relative;
+    transition: all 0.4s ease;
+    margin-left: 20px; /* Espacio para la línea conectora */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.hito-epico:hover {
+    transform: translateX(10px) scale(1.02); /* Se mueve a la derecha y crece */
+    background: linear-gradient(135deg, rgba(42, 45, 110, 0.9), rgba(32, 35, 85, 1));
+    box-shadow: 0 15px 40px rgba(171, 82, 197, 0.2); /* Sombra púrpura mística */
+}
+
+/* FECHA GIGANTE COMO MARCA DE AGUA */
+.fecha-grande {
+    font-family: 'Pirata One', cursive;
+    font-size: 4rem; /* ¡ENORME! */
+    color: rgba(255, 213, 30, 0.15); /* Dorado casi transparente */
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    line-height: 1;
+    pointer-events: none; /* Para que no moleste al ratón */
+}
+
+/* Título del hito */
+.hito-epico h3 {
+    font-family: 'Pirata One', cursive;
+    font-size: 2.8rem;
+    color: #ffd51e;
+    margin-bottom: 25px;
+    position: relative; /* Para estar encima de la fecha */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+/* Texto del hito */
+.hito-epico p {
+    font-family: 'Lora', serif;
+    font-size: 1.3rem; /* Texto de lectura grande y claro */
+    color: #f0f0f0;
+    line-height: 1.9;
+    max-width: 90%;
+}
+
+/* Puntos decorativos en la línea temporal */
+.hito-epico::before {
+    content: '✦'; /* Una estrella mágica */
+    position: absolute;
+    left: -36px; /* Posicionada sobre la línea izquierda */
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    color: #ffd51e;
+    text-shadow: 0 0 10px #ffd51e;
+    background: #202355; /* Para tapar la línea */
+    padding: 5px 0;
+}
+
+
+/* --- SECCIÓN MAPA  --- */
+.bloque-mapa { margin-bottom: 60px; margin-top: 60px;}
+
+/* Icono del título del mapa */
+.titulo-icono {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+.icono-seccion {
+    font-size: 2.5rem;
+    margin-right: 15px;
+}
+.titulo-icono h2 {
+    font-family: 'Pirata One';
+    color: #ffd51e;
+    font-size: 3rem;
+}
+
+.caja-mapa {
+    background: rgba(42, 45, 110, 0.6);
+    border: 2px solid #ab52c5; /* Borde morado */
+    border-radius: 20px;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.mapa-falso {
+    background: #1a1c42;
+    border: 3px dashed #ffd51e;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    text-align: center;
+    height: 100%;
+}
+
+.icono-grande { font-size: 5rem; margin-bottom: 20px; }
+.mapa-falso p { font-size: 1.2rem; color: #f5f5dc;}
+
+.info-ubicacion h4 {
+    color: #ffd51e;
+    font-family: 'Pirata One';
+    font-size: 2rem;
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+.info-ubicacion ul {
+    list-style: none;
+    padding: 0;
+}
+
+.info-ubicacion li {
+    color: #ccc;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+    font-family: 'Lora', serif;
+}
+
+/* --- VENTANA MODAL (POP-UP PARA VER FOTOS) --- */
+.modal {
+    display: none; /* Oculta por defecto */
+    position: fixed;
+    z-index: 2000; /* Encima de todo */
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.95); /* Fondo casi negro */
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    backdrop-filter: blur(5px); /* Desenfoca el fondo */
+}
+
+.modal-contenido {
+    max-width: 90%;
+    max-height: 80vh;
+    object-fit: contain; /* La imagen se ve entera sin recortes */
+    border: 3px solid #ffd51e;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(255, 213, 30, 0.5);
+    animation: zoomIn 0.3s ease; /* Efecto de entrada */
+}
+
+#caption-modal {
+    margin-top: 20px;
+    color: #ffd51e;
+    font-family: 'Pirata One';
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px black;
+}
+
+.cerrar-modal {
+    position: absolute;
+    top: 20px; right: 40px;
+    color: #ffd51e;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.cerrar-modal:hover { transform: scale(1.2); color: white; }
+
+/* Animación para la modal */
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/*PÁGINA CANCILLERÍA ARCANA */
+
+/* --- SECCIÓN PRINCIPAL --- */
+.seccion-cancilleria {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #202355, #2a2d6e);
+    padding: 60px 20px;
+}
+
+.contenedor-cancilleria {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Icono grande en la cabecera */
+.icono-cabecera-grande {
+    display: inline-block;
+    padding: 15px;
+    background: rgba(255, 213, 30, 0.2); /* Fondo dorado transparente */
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.icono-cabecera-grande i {
+    width: 64px; height: 64px;
+    color: #ffd51e; /* Icono dorado */
+}
+
+/* --- BOTONES DE PESTAÑAS (TABS) --- */
+.tabs-cancilleria {
+    display: flex;
+    flex-wrap: wrap; /* Si no caben, bajan de línea */
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.tab-btn {
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-family: 'Lora', serif; /* Usamos Lora para los botones, como en React */
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    border: none;
+    background: rgba(42, 45, 110, 0.6); /* Fondo inactivo */
+    color: #f5f5dc; /* Texto claro */
+    border: 1px solid rgba(255, 213, 30, 0.2); /* Borde sutil */
+}
+
+.tab-btn i { width: 20px; height: 20px; } /* Tamaño del icono */
+
+.tab-btn:hover {
+    background: rgba(42, 45, 110, 0.9);
+    transform: translateY(-2px);
+}
+
+/* ESTILO DE LA PESTAÑA ACTIVA */
+.tab-btn.activa {
+    /* Degradado dorado brillante */
+    background: linear-gradient(to right, #ffd51e, #e8c419);
+    color: #202355; /* Texto oscuro */
+    box-shadow: 0 0 15px rgba(255, 213, 30, 0.4);
+}
+
+/* --- CONTENEDOR PRINCIPAL DE LAS PESTAÑAS --- */
+.contenido-tabs {
+    background: rgba(42, 45, 110, 0.6);
+    backdrop-filter: blur(5px); /* Efecto cristal */
+    border-radius: 20px;
+    padding: 40px;
+    border: 2px solid rgba(255, 213, 30, 0.2);
+    min-height: 400px; /* Altura mínima para que no baile mucho */
+}
+
+/* Ocultar todas las pestañas por defecto */
+.tab-content {
+    display: none;
+    animation: aparecerSuave 0.5s ease; /* Animación de entrada */
+}
+
+/* Mostrar solo la activa */
+.tab-content.activo {
+    display: block;
+}
+
+/* Títulos dentro de las pestañas */
+.titulo-tab {
+    font-family: 'Pirata One';
+    color: #ffd51e;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.subtitulo-tab {
+    font-family: 'Pirata One';
+    color: #f5f5dc;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.texto-intro {
+    color: rgba(245, 245, 220, 0.8);
+    font-family: 'Lora', serif;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* --- LISTAS MÁGICAS (Pestaña Admisión) --- */
+.lista-magica, .lista-numerada-magica {
+    list-style: none; /* Quitamos los puntos por defecto */
+    padding-left: 20px;
+    margin-bottom: 30px;
+    font-family: 'Lora', serif;
+    font-size: 1.1rem;
+    color: rgba(245, 245, 220, 0.8);
+}
+
+.lista-magica li {
+    margin-bottom: 10px;
+    position: relative;
+}
+/* Punto dorado personalizado */
+.lista-magica li::before {
+    content: '•';
+    color: #ffd51e;
+    font-size: 1.5rem;
+    position: absolute;
+    left: -20px;
+    top: -5px;
+}
+
+/* Lista numerada personalizada */
+.lista-numerada-magica { counter-reset: mi-contador; }
+.lista-numerada-magica li {
+    counter-increment: mi-contador;
+    margin-bottom: 15px;
+    display: flex;
+    gap: 10px;
+}
+.lista-numerada-magica li::before {
+    content: counter(mi-contador) ".";
+    color: #ffd51e;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Botón dorado grande */
+.boton-dorado-grande {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(to right, #ffd51e, #e8c419);
+    color: #202355;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Lora', serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.boton-dorado-grande:hover {
+    box-shadow: 0 0 20px rgba(255, 213, 30, 0.5);
+    transform: translateY(-2px);
+}
+
+/* --- TARJETAS DE PATROCINIO (Colores) --- */
+.grid-patrocinios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-patrocinio {
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05); /* Fondo base muy sutil */
+    transition: transform 0.3s;
+}
+.tarjeta-patrocinio:hover { transform: translateY(-5px); }
+
+/* Colores específicos */
+.tarjeta-patrocinio.dorado { border: 1px solid rgba(255, 213, 30, 0.3); }
+.tarjeta-patrocinio.dorado h3, .tarjeta-patrocinio.dorado .dato-clave { color: #ffd51e; }
+
+.tarjeta-patrocinio.morado { border: 1px solid rgba(171, 82, 197, 0.3); }
+.tarjeta-patrocinio.morado h3, .tarjeta-patrocinio.morado .dato-clave { color: #ab52c5; }
+
+.tarjeta-patrocinio.verde { border: 1px solid rgba(0, 172, 127, 0.3); }
+.tarjeta-patrocinio.verde h3, .tarjeta-patrocinio.verde .dato-clave { color: #00ac7f; }
+
+.tarjeta-patrocinio h3 { font-family: 'Pirata One'; font-size: 1.3rem; margin-bottom: 10px; }
+.tarjeta-patrocinio p { font-family: 'Lora'; font-size: 1rem; color: rgba(245, 245, 220, 0.8); margin-bottom: 15px; }
+.dato-clave { font-weight: bold; display: block; }
+
+/* --- LISTA DE PERGAMINOS --- */
+.lista-pergaminos { display: flex; flex-direction: column; gap: 20px; }
+
+.item-pergamino {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05);
+}
+.item-pergamino i { width: 32px; height: 32px; flex-shrink: 0; margin-top: 5px;}
+
+/* Colores para pergaminos (igual que patrocinios) */
+.item-pergamino.dorado { border: 1px solid rgba(255, 213, 30, 0.3); }
+.item-pergamino.dorado i, .item-pergamino.dorado h3 { color: #ffd51e; }
+
+.item-pergamino.morado { border: 1px solid rgba(171, 82, 197, 0.3); }
+.item-pergamino.morado i, .item-pergamino.morado h3 { color: #ab52c5; }
+
+.item-pergamino.verde { border: 1px solid rgba(0, 172, 127, 0.3); }
+.item-pergamino.verde i, .item-pergamino.verde h3 { color: #00ac7f; }
+
+.item-pergamino h3 { font-family: 'Pirata One'; font-size: 1.3rem; margin-bottom: 5px; }
+.item-pergamino p { font-family: 'Lora'; font-size: 1rem; color: rgba(245, 245, 220, 0.8); }
+
+/* --- LISTA DE ARCHIVOS --- */
+.lista-archivos { display: flex; flex-direction: column; gap: 15px; }
+
+.item-archivo {
+    display: flex;
+    justify-content: space-between; /* Texto a la izquierda, icono a la derecha */
+    align-items: center;
+    padding: 20px;
+    background: rgba(42, 45, 110, 0.6);
+    border: 1px solid rgba(255, 213, 30, 0.2);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.item-archivo:hover { background: rgba(42, 45, 110, 0.9); border-color: #ffd51e; }
+
+.item-archivo h4 { font-family: 'Lora'; font-weight: bold; color: #f5f5dc; font-size: 1.1rem; }
+.item-archivo span { font-family: 'Lora'; font-size: 0.9rem; color: rgba(255, 213, 30, 0.7); }
+.item-archivo i { color: #ffd51e; }
+
+/* --- GRID DEL CLAUSTRO --- */
+.grid-claustro {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.tarjeta-maestro {
+    background: linear-gradient(to right, rgba(255, 213, 30, 0.1), rgba(171, 82, 197, 0.1));
+    border: 2px solid rgba(255, 213, 30, 0.2);
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+.tarjeta-maestro:hover { transform: translateY(-5px); border-color: #ffd51e; }
+
+.avatar-maestro {
+    width: 100px;  /* Un poco más grande para que se vea bien la cara */
+    height: 100px;
+    border-radius: 50%; /* Esto lo hace redondo */
+    object-fit: cover;  /* IMPORTANTE: Esto evita que la foto se deforme o aplaste */
+    border: 3px solid #ffd51e; /* Borde dorado */
+    box-shadow: 0 0 15px rgba(255, 213, 30, 0.3); /* Resplandor */
+    display: block;
+    margin: 0 auto 20px auto; /* Centrado */
+    background-color: #2a2d6e; /* Fondo por si la imagen es transparente */
+}
+
+.tarjeta-maestro h3 { font-family: 'Pirata One'; color: #ffd51e; font-size: 1.3rem; margin-bottom: 10px; }
+.cargo { font-family: 'Lora'; font-weight: bold; color: #f5f5dc; margin-bottom: 5px; }
+.especialidad { font-family: 'Lora'; color: rgba(245, 245, 220, 0.7); font-size: 0.9rem; }
+
+
+/* PÁGINA DISCIPLINAS ARCANAS --------------------------------------------------------------------------------------------------------------------------------------------------- */
+
+/* Sección principal */
+.seccion-disciplinas {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #202355, #2a2d6e);
+    padding: 60px 20px;
+}
+
+.contenedor-disciplinas {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Título intermedio más pequeño */
+.titulo-sin-icono.medio {
+    margin-top: 80px;
+    margin-bottom: 30px;
+}
+.titulo-sin-icono.medio h2 {
+    font-size: 2.5rem;
+}
+
+/* --- TARJETAS PRINCIPALES EXPANDIDAS --- */
+.bloque-principal {
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* Espacio entre las grandes tarjetas */
+}
+
+.tarjeta-disciplina-grande {
+    background: rgba(42, 45, 110, 0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 35px;
+    border: 2px solid transparent; /* Se define por tipo */
+    transition: all 0.3s ease;
+}
+
+.tarjeta-disciplina-grande:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Cabecera de la tarjeta (Icono + Título) */
+.cabecera-tarjeta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.cabecera-tarjeta i { width: 40px; height: 40px; }
+.cabecera-tarjeta h3 {
+    font-family: 'Pirata One';
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+/* Descripción introductoria */
+.intro-disciplina {
+    font-family: 'Lora', serif;
+    font-size: 1.2rem;
+    color: #f5f5dc;
+    margin-bottom: 25px;
+}
+
+/* Separador decorativo */
+.separador-runico {
+    height: 2px;
+    margin: 25px 0;
+    opacity: 0.3;
+    background: currentColor; /* Hereda el color del texto de la tarjeta */
+}
+
+/* Contenedor de detalles (Materias y Salidas) */
+.detalle-expandido {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas */
+    gap: 30px;
+    background: rgba(0,0,0,0.2); /* Fondo un poco más oscuro */
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.columna-detalle h4 {
+    font-family: 'Pirata One';
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.columna-detalle h4 i { width: 20px; height: 20px; }
+
+.columna-detalle ul {
+    list-style: none;
+    padding: 0;
+    font-family: 'Lora', serif;
+}
+.columna-detalle li {
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 20px;
+    color: rgba(245, 245, 220, 0.9);
+}
+/* Puntito personalizado para las listas */
+.columna-detalle li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: currentColor; /* Hereda color */
+}
+
+/* --- TEMAS DE COLOR PARA LAS TARJETAS --- */
+
+/* TEMA 1: HECHICERÍA (Dorado/Fuego) */
+.tarjeta-disciplina-grande.hechiceria {
+    border-color: rgba(255, 213, 30, 0.4);
+    color: #ffd51e; /* Color principal del texto */
+}
+.tarjeta-disciplina-grande.hechiceria:hover { border-color: #ffd51e; box-shadow: 0 0 20px rgba(255, 213, 30, 0.2); }
+.hechiceria .intro-disciplina { color: rgba(255, 213, 30, 0.9); }
+
+/* TEMA 2: ALQUIMIA (Morado/Verde tóxico) */
+.tarjeta-disciplina-grande.alquimia {
+    border-color: rgba(171, 82, 197, 0.4);
+    color: #ab52c5;
+}
+.tarjeta-disciplina-grande.alquimia:hover { border-color: #ab52c5; box-shadow: 0 0 20px rgba(171, 82, 197, 0.2); }
+.alquimia .intro-disciplina { color: rgba(171, 82, 197, 0.9); }
+
+/* TEMA 3: ASESINAS (Rojo oscuro/Sangre) */
+.tarjeta-disciplina-grande.asesinas {
+    border-color: rgba(220, 20, 60, 0.4); /* Rojo carmesí */
+    color: #ff4d4d; /* Rojo brillante para texto */
+    background: linear-gradient(to bottom right, rgba(42, 45, 110, 0.7), rgba(0, 0, 0, 0.8)); /* Fondo más oscuro */
+}
+.tarjeta-disciplina-grande.asesinas:hover { border-color: #ff4d4d; box-shadow: 0 0 20px rgba(220, 20, 60, 0.3); }
+.asesinas .intro-disciplina { color: rgba(255, 100, 100, 0.9); }
+.asesinas .columna-detalle li { color: rgba(255, 200, 200, 0.9); }
+
+
+/* --- GRID DE ESPECIALIDADES (Tarjetas pequeñas) --- */
+.grid-especialidades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-especialidad {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s;
+}
+.tarjeta-especialidad:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 213, 30, 0.5);
+    transform: translateY(-3px);
+}
+.tarjeta-especialidad i {
+    color: #ffd51e;
+    width: 32px; height: 32px;
+    margin-bottom: 15px;
+}
+.tarjeta-especialidad h3 {
+    font-family: 'Pirata One';
+    color:#ffd51e ;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+.tarjeta-especialidad p {
+    font-family: 'Lora', serif;
+    color: #f5f5dc;
+    font-size: 0.95rem;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+    .detalle-expandido {
+        grid-template-columns: 1fr; /* Una sola columna en móviles */
+        gap: 20px;
+    }
+    .cabecera-tarjeta h3 { font-size: 1.8rem; }
+}
+

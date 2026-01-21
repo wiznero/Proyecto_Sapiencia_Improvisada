@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Academia | Sapiencia Improvisada</title>
+    <link rel="stylesheet" href="estilos_indexsapiencia.css">
+</head>
+<body>
+    
+    <header class="cabecera">
+        <div class="logo-container">
+            <img src="img/logos/logobueno.png" alt="logo sapiencia" class="logo-img">
+        </div>
+        <div class="caja-nombre">
+            <span class="nombre-sitio">Sapiencia Improvisada</span>
+        </div>
+        <input type="checkbox" id="menu-check" class="menu-checkbox">
+        <label for="menu-check" class="menu-bttn">MENÚ ▼</label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="academia.html">La Academia</a></li>
+                <li><a href="disciplinas.html">Disciplinas</a></li>
+                <li><a href="cancilleria.html">Cancillería</a></li>
+                <li><a href="oraculo.html">El Oráculo</a></li>
+                <li><a href="red-eterea.html">Red Etérea</a></li>
+                <li><a href="contacto.html">Enviar Cuervos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="seccion-academia">
+        <div class="contenedor-academia">
+
+            <div class="cabecera-seccion  oculto">
+                <h1>La Academia</h1>
+                <p class="subtitulo-magico  oculto">Conoce nuestras instalaciones, historia y ubicación</p>
+            </div>
+
+            <div class="bloque-galeria  oculto">
+                <div class="titulo-sin-icono  oculto">
+                    <h2>Aulas de Estudio</h2>
+                </div>
+
+                <div class="grid-galeria  oculto">
+                    
+                    <div class="tarjeta-galeria" onclick="abrirModal(this)">
+                        <div class="marco-imagen">
+                            <img src="img/Aulas/alquimia.png" alt="Laboratorio de Alquimia" class="img-zoom">
+                            <div class="capa-hover">🔍</div>
+                        </div>
+                        <div class="info-tarjeta">
+                            <h3>Laboratorio de Alquimia</h3>
+                            <p>Instalaciones de última generación con calderos místicos y destiladores.</p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-galeria" onclick="abrirModal(this)">
+                        <div class="marco-imagen">
+                            <img src="img/Aulas/biblioteca.png" alt="Biblioteca Arcana" class="img-zoom">
+                            <div class="capa-hover">🔍</div>
+                        </div>
+                        <div class="info-tarjeta">
+                            <h3>Biblioteca Arcana</h3>
+                            <p>Más de 10,000 grimorios y tomos de conocimiento mágico ancestral.</p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-galeria" onclick="abrirModal(this)">
+                        <div class="marco-imagen">
+                            <img src="img/Aulas/hechiceria.png" alt="Torre de Hechicería" class="img-zoom">
+                            <div class="capa-hover">🔍</div>
+                        </div>
+                        <div class="info-tarjeta">
+                            <h3>Torre de Hechicería</h3>
+                            <p>Salas equipadas con círculos de invocación y protecciones arcanas.</p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-galeria" onclick="abrirModal(this)">
+                        <div class="marco-imagen">
+                            <img src="img/Aulas/observatorio.png" alt="Observatorio Astral" class="img-zoom">
+                            <div class="capa-hover">🔍</div>
+                        </div>
+                        <div class="info-tarjeta">
+                            <h3>Observatorio Astral</h3>
+                            <p>Torre para el estudio de astrología mágica y adivinación celestial.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="bloque-galeria  oculto">
+                <div class="titulo-sin-icono">
+                    <h2>Instalaciones del Campus</h2>
+                </div>
+                
+                <div class="grid-galeria">
+                    
+                    <div class="tarjeta-galeria" onclick="abrirModal(this)">
+                        <div class="marco-imagen">
+                            <img src="img/Instalaciones/arena duelos.png" alt="Arena de Duelos" class="img-zoom">
+                            <div class="capa-hover">🔍</div>
+                        </div>
+                        <div class="info-tarjeta">
+                            <h3>Arena de Duelos</h3>
+                            <p>Espacio protegido para la práctica de combate mágico supervisado.</p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-galeria" onclick="abrirModal(this)">
+                        <div class="marco-imagen">
+                            <img src="img/Instalaciones/artes_ilusorias.png" alt="Salón de Ilusiones" class="img-zoom">
+                            <div class="capa-hover">🔍</div>
+                        </div>
+                        <div class="info-tarjeta">
+                            <h3>Salón de Ilusiones</h3>
+                            <p>Espacio diseñado para manipular la percepción y la realidad.</p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-galeria" onclick="abrirModal(this)">
+                        <div class="marco-imagen">
+                            <img src="img/Instalaciones/invernadero.png" alt="Invernadero de Herbología" class="img-zoom">
+                            <div class="capa-hover">🔍</div>
+                        </div>
+                        <div class="info-tarjeta">
+                            <h3>Invernadero de Herbología</h3>
+                            <p>Cultivo de plantas carnívoras y hongos mágicos.</p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-galeria" onclick="abrirModal(this)">
+                        <div class="marco-imagen">
+                            <img src="img/Instalaciones/reserva_criaturas.png" alt="Reserva de Criaturas" class="img-zoom">
+                            <div class="capa-hover">🔍</div>
+                        </div>
+                        <div class="info-tarjeta">
+                            <h3>Reserva de Criaturas</h3>
+                            <p>Hábitat natural para el cuidado y estudio de la fauna mágica.</p>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta-galeria" onclick="abrirModal(this)">
+                        <div class="marco-imagen">
+                            <img src="img/Instalaciones/sala de estudiantes.png" alt="Sala de Estudiantes" class="img-zoom">
+                            <div class="capa-hover">🔍</div>
+                        </div>
+                        <div class="info-tarjeta">
+                            <h3>Sala Común de Estudiantes</h3>
+                            <p>Zona de descanso, chimeneas y juegos de estrategia arcana.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="bloque-leyenda-gigante  oculto">
+                <div class="titulo-sin-icono">
+                    <h2>Nuestra Leyenda</h2>
+                </div>
+                
+                <div class="timeline-gigante">
+                    <div class="hito-epico">
+                        <div class="fecha-grande">Año 850</div>
+                        <h3>Los Orígenes</h3>
+                        <p>El Instituto fue fundado por el Archimaestre Sergio El sabio sobre las ruinas de una antigua civilización dracónica, unificando por primera vez las escuelas dispersas del reino.</p>
+                    </div>
+
+                    <div class="hito-epico">
+                        <div class="fecha-grande">Año 1200</div>
+                        <h3>La Era Dorada</h3>
+                        <p>El Instituto alcanzó su máximo esplendor. Fue aquí donde se desarrollaron las técnicas modernas de alquimia y se codificaron los principios fundamentales de la hechicería que usamos hoy.</p>
+                    </div>
+
+                    <div class="hito-epico">
+                        <div class="fecha-grande">Actualidad</div>
+                        <h3>El Legado Moderno</h3>
+                        <p>Hoy en día, Sapiencia Improvisada combina tradiciones ancestrales con el caos controlado de la magia moderna, formando a los líderes del mañana.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bloque-mapa  oculto">
+                <div class="titulo-icono">
+                    <span class="icono-seccion">📍</span>
+                    <h2>Mapa Oculto - Ubicación</h2>
+                </div>
+                
+                <div class="caja-mapa">
+                    
+                    <div class="tarjeta-galeria" onclick="abrirModal(this)" style="height: 100%; min-height: 400px;">
+                        <div class="marco-imagen" style="height: 100%;">
+                            <img src="img/Instalaciones/mapa_oculto.png" alt="Mapa del Valle de las Nieblas" class="img-zoom">
+                            <div class="capa-hover">🔍</div>
+                        </div>
+                    </div>
+
+                    <div class="info-ubicacion">
+                        <h4>Valle de las Nieblas Eternas</h4>
+                        <p>El Instituto se encuentra oculto en las montañas del norte, protegido por encantamientos de anti-aparición.</p>
+                        
+                        <h4>Cómo Llegar</h4>
+                        <ul>
+                            <li>•  <strong>Portal Principal:</strong> Desde la estación central de la Capital Real.</li>
+                            <li>•  <strong>Transporte Etéreo:</strong> Tren invisible de las 9:00 AM.</li>
+                            <li>•  <strong>Carruajes:</strong> Disponibles en el pueblo mágico más cercano.</li>
+                        </ul>
+                        
+                        <div style="margin-top: 20px; font-size: 0.9em; color: #ffd51e; font-style: italic;">
+                            * Toca el mapa para ampliar los detalles geográficos.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="modal-imagen" class="modal" onclick="cerrarModal()">
+        <span class="cerrar-modal">&times;</span>
+        <img class="modal-contenido" id="img-en-modal">
+        <div id="caption-modal"></div>
+    </div>
+
+    <footer class="pie-pagina">
+        <div class="grid-pie">
+            <div class="logo-pie"><img src="img/logos/Biglogo.png" alt="Escudo"></div>
+            <div class="info-pie">
+                <p>Academia de Sapiencia Improvisada y Artes Caóticas</p>
+            </div>
+            <div class="social-pie"><a href="red-eterea.html">Red Etérea</a></div>
+        </div>
+        <div class="derechos"><p>&copy; 2025 Sapiencia Improvisada</p></div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

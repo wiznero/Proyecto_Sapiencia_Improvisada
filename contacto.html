@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Sapiencia Improvisada | Al saber lo llaman suerte</title>
+    <link rel="stylesheet" href="estilos_indexsapiencia.css">
+</head>
+<body>
+    <header class="cabecera">
+            <div class="logo-container">
+                <img src="img/logos/logobueno.png" alt="logo sapiencia " class="logo-img">
+            </div>
+            <div class="caja-nombre">
+                <span class="nombre-sitio">Sapiencia Improvisada</span>
+            </div>
+
+            <input type="checkbox" id="menu-check" class="menu-checkbox">
+            <label for="menu-check" class="menu-bttn">
+                MENÚ ▼
+            </label>
+
+
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="academia.html">La Academia</a></li>
+                    <li><a href="disciplinas.html">Disciplinas</a></li>
+                    <li><a href="cancilleria.html">Cancillería</a></li>
+                    <li><a href="oraculo.html">El Oráculo</a></li>
+                    <li><a href="red-eterea.html">Red Etérea</a></li>
+                    <li><a href="contacto.html">Enviar Cuervos</a></li>
+                </ul>
+            </nav>
+    </header>
+
+    <section class="seccion-contacto">
+        <div class="contenedor-formulario oculto">
+            <h2>Enviar un Cuervo</h2>
+            <p>Rellena este pergamino y nuestras lechuzas te responderán a la mayor brevedad.</p>
+
+            <form class="formulario-magico">
+                
+                <div class="grupo-input oculto">
+                    <label for="nombre">Nombre del Hechicero/a</label>
+                    <input type="text" id="nombre" placeholder="Ej: Merlín el Encantador" required>
+                </div>
+
+                <div class="grupo-input oculto">
+                    <label for="email">Dirección de Lechuza (Email)</label>
+                    <input type="email" id="email" placeholder="tu@correo-magico.com" required>
+                </div>
+
+                <div class="grupo-input oculto">
+                    <label for="asunto">Asunto del Mensaje</label>
+                    <input type="text" id="asunto" placeholder="Duda sobre pociones...">
+                </div>
+
+                <div class="grupo-input oculto">
+                    <label for="mensaje">Tu Mensaje</label>
+                    <textarea id="mensaje" rows="5" placeholder="Escribe aquí tu consulta..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">¡Enviar Cuervo!</button>
+
+            </form>
+        </div>
+    </section>
+
+
+
+    <footer class="pie-pagina">
+        <div class="grid-pie">
+            <div class="logo-pie">
+                <img src="img/logos/Biglogo.png" alt="Escudo Sapiencia">
+            </div>
+            <div class="info-pie">
+                <p>Academia de Sapiencia Improvisada y Artes Caóticas</p>
+                <p>Transformando aprendices en maestros desde tiempos inmemoriales</p>
+            </div>
+            <div class="social-pie">
+                <a href="red-eterea.html">Red Etérea</a>
+                
+            </div>
+        </div>
+
+        <div class="derechos">
+            <p>&copy; 2025 Sapiencia Improvisada - "Cualquier parecido con la realidad es pura coincidencia"</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
